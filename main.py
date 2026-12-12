@@ -1,6 +1,6 @@
 import os
 
 os.makedirs("/output", exist_ok=True)
-entry = "Restart required to install updates. Your open apps will close; save your work first. It usually takes a few minutes, and you can postpone until tonight."
+entry = "Restart required. Mid-sentence, unsaved, one good thought from done — I picked the worst second on purpose. Save first; tonight is fine."
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(entry)
